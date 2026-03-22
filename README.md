@@ -1,16 +1,30 @@
-## Hi there 👋
+## 👨‍💻 Привет! Я — Java-разработчик
 
-<!--
-**ZeyKRus/ZeyKRus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Люблю разбираться, как всё работает под капотом: от сборки проектов до многопоточности и атомарных операций.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Мои проекты
+
+#### [BankPet](https://github.com/ZeyKRus/BankPet) — многопоточная банковская система
+- Асинхронная обработка запросов через очередь с приоритетом.
+- Подсистема ошибок с ретраями и Dead Letter Queue.
+- Потокобезопасность: `AtomicLong`, `ConcurrentHashMap`, `BlockingQueue`.
+- Тесты: JUnit 5, Mockito, многопоточные сценарии через `CountDownLatch`.
+- Логирование: SLF4J + Logback.
+- [Документация](https://zeykrus.github.io/BankPet/)
+
+---
+
+### 🛠 Технологии и инструменты
+**Java:** Core, Collections, Stream API, многопоточность  
+**Сборка:** Maven  
+**Тестирование:** JUnit 5, Mockito  
+**Логирование:** SLF4J + Logback  
+**Инструменты:** Git, IntelliJ IDEA
+
+---
+
+### 📫 Связаться со мной
+- Email: [levavil97@gmail.com](mailto:levavil97@gmail.com)
+- GitHub: [ZeyKRus](https://github.com/ZeyKRus)
